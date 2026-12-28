@@ -1,3 +1,5 @@
 /pcbway_production/*
 .vscode/
 fp-info-cache
+*.lck
+
